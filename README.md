@@ -1,4 +1,28 @@
-## Hi there 👋
+# Hi there 👋
+
+I'm Tsiphen Zeng.
+
+🎓 Education:
+
+B.S. in Mathematics & Applied Mathematics, Chongqing University
+
+M.S. student in Algorithms, Peking University
+
+🧪 Current:
+
+Research intern at Tsinghua University AIR Group
+
+Focus on Reasoning Optimization
+
+🛠 Tools & Skills:
+
+Python · MATLAB
+
+📫 Contact:
+
+Email: tsiphen_z@foxmail.com
+
+Always interested in building efficient algorithms and intelligent systems 🚀
 
 <!--
 **Tsiphen/Tsiphen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
